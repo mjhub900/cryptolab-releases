@@ -1,10 +1,10 @@
 {
  "format": "cryptolab-release",
- "release": "7.7",
- "engine": "11.0.0-integrated-main.7.7",
- "file": "updates/CryptoLab-V11-Main7.7-AISync-update.zip",
- "sha256": "f1ac6340aaad7f68c203f10cb9535814ab885f9edbe8d8745a23ed310aa38453",
- "size": 2327244,
+ "release": "7.8",
+ "engine": "11.0.0-integrated-main.7.8",
+ "file": "updates/CryptoLab-V11-Main7.8-StorageGPU-update.zip",
+ "sha256": "537059013ee887cede141289b6f429f84d3d781bbd75a4460c881b90c3da82d3",
+ "size": 26105024,
  "published": "2026-12-01",
- "notes": "Nightly AI sync between your PCs (Settings > AI sync); includes 7.6.1."
+ "notes": "Storage page (move the lab data, daily backups, monthly archive), graphics card switch, Close CryptoLab and safe Windows shutdown, Check for updates now, no more frozen window, clean look for the advanced view."
 }
