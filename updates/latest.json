@@ -1,10 +1,10 @@
 {
  "format": "cryptolab-release",
- "release": "7.8.1",
+ "release": "7.8.2",
  "engine": "11.0.0-integrated-main.7.8",
- "file": "updates/CryptoLab-V11-Main7.8.1-PhoneKey-update.zip",
- "sha256": "1680eb5ae73b63dae9da9a2caf365abe821d8617c73e9e0129f5e7d740d55a6f",
- "size": 26110503,
+ "file": "updates/CryptoLab-V11-Main7.8.2-WindowFix-update.zip",
+ "sha256": "e32ade00649b082d3e1d8ac32348161f0ca9bdced106d79f69a7b78aa32a5672",
+ "size": 26110899,
  "published": "2026-12-01",
- "notes": "The AI sync key can be entered once over the phone link; includes everything in 7.8."
+ "notes": "Fixes the CryptoLab window freezing on 'loading' (the browser dashboard was fine); includes everything in 7.8.1."
 }
