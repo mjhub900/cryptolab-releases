@@ -1,10 +1,10 @@
 {
  "format": "cryptolab-release",
- "release": "7.6.1",
- "engine": "11.0.0-integrated-main.7.6",
- "file": "updates/CryptoLab-V11-Main7.6.1-GitHubUpdates-update.zip",
- "sha256": "02888c2df45335bb112d13344dbcb07163247e9cfffc9430be394564c9f177b4",
- "size": 2013222,
+ "release": "7.7",
+ "engine": "11.0.0-integrated-main.7.7",
+ "file": "updates/CryptoLab-V11-Main7.7-AISync-update.zip",
+ "sha256": "f1ac6340aaad7f68c203f10cb9535814ab885f9edbe8d8745a23ed310aa38453",
+ "size": 2327244,
  "published": "2026-12-01",
- "notes": "Updates from GitHub for both editions; the CryptoLab Personal one-window app; evidence team and history test (7.6)."
+ "notes": "Nightly AI sync between your PCs (Settings > AI sync); includes 7.6.1."
 }

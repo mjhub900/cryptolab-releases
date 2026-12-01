@@ -64,6 +64,8 @@ They contain no passwords or keys.
 
 ## Privacy and safety
 
-- Everything runs on your PC. CryptoLab only *downloads* public market data and its own updates; it sends nothing to anyone. Its reports go to a folder on your PC. If that folder is inside OneDrive, your own OneDrive syncs it to your own account, nowhere else.
+- Everything runs on your PC. CryptoLab *downloads* public market data and its own updates.
+- It sends nothing anywhere, unless you turn on **AI sync** (Settings → AI sync) with a key you were given. Then each night it uploads only what its AIs have learned (numbers and scores, no personal data) to a private GitHub repository shared by the beta group, and downloads the best versions back.
+- Its reports go to a folder on your PC. If that folder is inside OneDrive, your own OneDrive syncs it to your own account, nowhere else.
 - Pretend money only; it never connects to a brokerage or exchange account.
 - Third-party parts it uses are listed, with checksums, in the program's `vendor\VENDOR-README.txt`.
