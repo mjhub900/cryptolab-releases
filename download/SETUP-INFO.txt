@@ -1,8 +1,8 @@
 CryptoLab Personal setup
-Version:  7.9
+Version:  7.10
 Built:    2026-12-01
 File:     CryptoLab-Personal-Setup.exe
-Size:     14121901 bytes
-SHA-256:  3998d8e965ba6e9bf40e8311ba7125547d78c44d4e8108b3666e076efcfb809d
+Size:     14194684 bytes
+SHA-256:  e524936a0c460428072635f811cf9dbe101a7d1a0139a50c92995971cb1eeed6
 
 Check it on Windows (PowerShell):  Get-FileHash .\CryptoLab-Personal-Setup.exe
