@@ -1,0 +1,10 @@
+{
+ "format": "cryptolab-release",
+ "release": "7.6.1",
+ "engine": "11.0.0-integrated-main.7.6",
+ "file": "updates/CryptoLab-V11-Main7.6.1-GitHubUpdates-update.zip",
+ "sha256": "02888c2df45335bb112d13344dbcb07163247e9cfffc9430be394564c9f177b4",
+ "size": 2013222,
+ "published": "2026-12-01",
+ "notes": "Updates from GitHub for both editions; the CryptoLab Personal one-window app; evidence team and history test (7.6)."
+}
