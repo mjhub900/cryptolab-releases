@@ -1,10 +1,10 @@
 {
  "format": "cryptolab-release",
- "release": "7.8.3",
- "engine": "11.0.0-integrated-main.7.8",
- "file": "updates/CryptoLab-V11-Main7.8.3-PastPatterns-update.zip",
- "sha256": "d00738c3b1ae588fec18d9c8e5c33e403c66af4aa4c0be89e1081546b18e3671",
- "size": 26126044,
+ "release": "7.9",
+ "engine": "11.0.0-integrated-main.7.9",
+ "file": "updates/CryptoLab-V11-Main7.9-PatternsResetSync-update.zip",
+ "sha256": "537c77fd206fbcd254119ff3a2218d5fd15e6f65dbf76a88fa14317453cd972c",
+ "size": 26454972,
  "published": "2026-12-01",
- "notes": "Past patterns on the live chart: the moments in the last year that moved most like now, and what the market did next; plus a likely-range band. Includes the 7.8.2 window fix."
+ "notes": "Past patterns on every chart with each AI's pick, a new pattern trading team, a Reset P&L button (controls out of totals), and smaller AI sync packs. Engine update; all data kept."
 }
