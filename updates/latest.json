@@ -1,10 +1,10 @@
 {
  "format": "cryptolab-release",
- "release": "7.10",
- "engine": "11.0.0-integrated-main.7.10",
- "file": "updates/CryptoLab-V11-Main7.10-LearningPatterns-update.zip",
- "sha256": "c2cacbf8ab0d980830a76781a93ebff026ef2e97da8b29f8a534c79467b06316",
- "size": 26787512,
- "published": "2026-12-01",
- "notes": "Fixes the 7.9 update being rejected on some PCs (works without numpy); Invest learning pattern AIs re-checking every 15 minutes; includes everything in 7.9."
+ "release": "7.11",
+ "engine": "11.0.0-integrated-main.7.11",
+ "file": "updates/CryptoLab-V11-Main7.11-ClockFix-update.zip",
+ "sha256": "d6ca8168cbacb26161084fd044b5d25d94e91ac2941c8ba95506a6772e6d5b8e",
+ "size": 38844566,
+ "published": "2026-12-02",
+ "notes": "CryptoLab keeps its own correct time when a PC clock is off (no admin needed); Python 3.15 support; US2000 history fix; includes everything in 7.9 and 7.10."
 }
