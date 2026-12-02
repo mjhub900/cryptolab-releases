@@ -1,10 +1,10 @@
 {
  "format": "cryptolab-release",
- "release": "7.11",
+ "release": "7.12",
  "engine": "11.0.0-integrated-main.7.11",
- "file": "updates/CryptoLab-V11-Main7.11-ClockFix-update.zip",
- "sha256": "d6ca8168cbacb26161084fd044b5d25d94e91ac2941c8ba95506a6772e6d5b8e",
- "size": 38844566,
+ "file": "updates/CryptoLab-V11-Main7.12-PercentPatterns-update.zip",
+ "sha256": "16469bde46b1a9c797383bc75ff977558da428233cfd36afe81013ade46db619",
+ "size": 38846430,
  "published": "2026-12-02",
- "notes": "CryptoLab keeps its own correct time when a PC clock is off (no admin needed); Python 3.15 support; US2000 history fix; includes everything in 7.9 and 7.10."
+ "notes": "Past patterns matched by percentage moves (they sit on the live price), a Past patterns setting, and an honest per-window 'proven'; includes everything in 7.11."
 }
