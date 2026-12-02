@@ -1,10 +1,10 @@
 {
  "format": "cryptolab-release",
- "release": "7.16",
+ "release": "7.17",
  "engine": "11.0.0-integrated-main.7.16",
- "file": "updates/CryptoLab-V11-Main7.16-KalshiHistory-update.zip",
- "sha256": "68f7419ebc4814276f00eb2e0f41c79472252c99b98aa26730f8e75a625c3ab6",
- "size": 39544905,
+ "file": "updates/CryptoLab-V11-Main7.17-AdminTeam-update.zip",
+ "sha256": "421696de47b1cfd8f8c7cd2f72840c72d011b32332d7bfac31f4abecba75625c",
+ "size": 39569017,
  "published": "2026-12-02",
- "notes": "Kalshi history AIs (off unless you turn it on): they learn from Kalshi's settled 15-minute windows in tested stages; the replay school and these AIs now go into the nightly AI sync; includes everything in 7.15."
+ "notes": "Detail tab on every PC; admin PC with the Advanced view and Team PCs (sealed nightly reports from every PC); every button works over Tailscale; update requirements (optional features switch off, required ones make an update wait) with a signed Python install; includes everything in 7.16."
 }
