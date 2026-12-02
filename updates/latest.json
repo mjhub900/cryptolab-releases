@@ -1,10 +1,10 @@
 {
  "format": "cryptolab-release",
- "release": "7.13",
+ "release": "7.14",
  "engine": "11.0.0-integrated-main.7.13",
- "file": "updates/CryptoLab-V11-Main7.13-LearningKalshiPatterns-update.zip",
- "sha256": "5afaf5b8f39dda2079a14ba676fd7ad7d16a87b82f914ad853fd8dd2eaa835ec",
- "size": 39180053,
+ "file": "updates/CryptoLab-V11-Main7.14-Limits-update.zip",
+ "sha256": "8bd78cd168da76b62e96e340f90c65b8f5093f1ae54a3e89d31ef28b051d25d3",
+ "size": 39185916,
  "published": "2026-12-02",
- "notes": "Kalshi 15-minute learning pattern AIs (one per strategy, learn from every window, real exits, practice run on history); includes everything in 7.12."
+ "notes": "Your CPU / GPU / RAM limits (hard CPU cap, no admin needed) and the past-pattern search on the graphics card; includes everything in 7.13."
 }
