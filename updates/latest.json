@@ -1,10 +1,10 @@
 {
  "format": "cryptolab-release",
- "release": "7.15",
- "engine": "11.0.0-integrated-main.7.13",
- "file": "updates/CryptoLab-V11-Main7.15-ReplaySchool-update.zip",
- "sha256": "8852c23f2524761d7b741d3a83e7e583e2eb3e28354a8313aca6487612f46887",
- "size": 39192490,
+ "release": "7.16",
+ "engine": "11.0.0-integrated-main.7.16",
+ "file": "updates/CryptoLab-V11-Main7.16-KalshiHistory-update.zip",
+ "sha256": "68f7419ebc4814276f00eb2e0f41c79472252c99b98aa26730f8e75a625c3ab6",
+ "size": 39544905,
  "published": "2026-12-02",
- "notes": "The replay school (off unless you turn it on): AIs replay history and learn from right/wrong only, with an untouched 6-month final test; includes everything in 7.14."
+ "notes": "Kalshi history AIs (off unless you turn it on): they learn from Kalshi's settled 15-minute windows in tested stages; the replay school and these AIs now go into the nightly AI sync; includes everything in 7.15."
 }
