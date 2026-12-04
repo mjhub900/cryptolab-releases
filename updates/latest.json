@@ -1,10 +1,10 @@
 {
  "format": "cryptolab-release",
- "release": "11.4",
- "engine": "11.0.0-integrated-main.11.3",
- "file": "updates/CryptoLab-V11-Main11.4-full-update.zip",
- "sha256": "89d1e10b3a8a727a3fe1d742c8dd98344d5f1f44cd21b71f50f3c506ac665a91",
- "size": 2650637,
+ "release": "11.5",
+ "engine": "11.0.0-integrated-main.11.5",
+ "file": "updates/CryptoLab-V11-Main11.5-full-update.zip",
+ "sha256": "e0d0d504f6216b35e397bb1327e40a00242799624bffbedec8de64f5ae91b5c7",
+ "size": 3169099,
  "published": "2026-12-04",
- "notes": "Advanced view on every PC (new Kalshi 15-minute chart with each AI's line, per-stock Invest chart); priority groups (High/Medium/Low); update history with the reason for any failure; graphics-card use for history training; installs over 7.17 and every release since."
+ "notes": "Replay school 2 (AIs practise on all available history until they get the next unseen stretch right; newest 6 months kept back for an honest final score); Night only / Full run / Off schedule; Extensive training switch (off by default) with ~550 learning-only S&P 500 stocks and ETFs; benchmark of every AI workload. Includes everything in 11.4; installs over 7.17 and every release since."
 }
