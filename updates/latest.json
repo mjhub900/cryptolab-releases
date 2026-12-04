@@ -1,10 +1,10 @@
 {
  "format": "cryptolab-release",
- "release": "7.17",
- "engine": "11.0.0-integrated-main.7.16",
- "file": "updates/CryptoLab-V11-Main7.17-AdminTeam-update.zip",
- "sha256": "421696de47b1cfd8f8c7cd2f72840c72d011b32332d7bfac31f4abecba75625c",
- "size": 39569017,
- "published": "2026-12-02",
- "notes": "Detail tab on every PC; admin PC with the Advanced view and Team PCs (sealed nightly reports from every PC); every button works over Tailscale; update requirements (optional features switch off, required ones make an update wait) with a signed Python install; includes everything in 7.16."
+ "release": "11.4",
+ "engine": "11.0.0-integrated-main.11.3",
+ "file": "updates/CryptoLab-V11-Main11.4-full-update.zip",
+ "sha256": "89d1e10b3a8a727a3fe1d742c8dd98344d5f1f44cd21b71f50f3c506ac665a91",
+ "size": 2650637,
+ "published": "2026-12-04",
+ "notes": "Advanced view on every PC (new Kalshi 15-minute chart with each AI's line, per-stock Invest chart); priority groups (High/Medium/Low); update history with the reason for any failure; graphics-card use for history training; installs over 7.17 and every release since."
 }
